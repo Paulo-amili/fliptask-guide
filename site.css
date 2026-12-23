@@ -53,3 +53,22 @@ footer { border-top:1px solid var(--line); padding-block:1.4rem; }
   header nav { gap:.45rem; }
   header nav a, .demo-nav { font-size:.8rem; }
 }
+
+.installation section + section {
+  margin-top: 2rem;
+  padding-top: .5rem;
+  border-top: 1px solid var(--line);
+}
+
+.installation .button,
+.installation details {
+  margin-top: .5rem;
+}
+
+.installation ol {
+  padding-inline-start: 1.5rem;
+}
+
+.installation .checksum {
+  overflow-wrap: anywhere;
+}
